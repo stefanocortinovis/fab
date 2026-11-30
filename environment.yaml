@@ -1,0 +1,29 @@
+name: fab-env
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - arviz
+  - ipykernel
+  - joblib
+  - jupyterlab
+  - matplotlib
+  - numba
+  - numpy
+  - nutpie
+  - pandas
+  - pip
+  - pre-commit
+  - pyarrow
+  - pymc
+  - ruff
+  - scikit-learn
+  - scipy
+  - seaborn
+  - shapely
+  - statsmodels
+  - tqdm
+  - pip:
+    - geoparse
+    - --editable ".[experiments]"
